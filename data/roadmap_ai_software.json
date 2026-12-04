@@ -1,0 +1,53 @@
+{
+  "department": "인공지능소프트웨어학과",
+  "program": "전문학사 (3학년제)",
+  "goal": "인공지능 서비스 구현 & 응용소프트웨어 개발",
+  "source": "동양미래대학교 학과 홈페이지 '학사로드맵' 이미지를 직접 보고 옮김 (공식 선수과목·교과목 개요는 로드맵에 없음)",
+  "verified_by_student": false,
+  "categories": ["컴퓨터사고프로그래밍", "웹/앱 개발 서비스 구현", "빅데이터분석", "인공지능 구현"],
+  "micro_tracks": {
+    "인공지능": "로드맵에서 검은 테두리로 표시된 과목",
+    "빅데이터": "로드맵에서 파란 테두리로 표시된 과목",
+    "기계학습/딥러닝": "로드맵에서 보라색으로 채워진 과목"
+  },
+  "courses": [
+    {"name": "컴퓨터공학기초", "year": 1, "semester": 1, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "프로그래밍기초", "year": 1, "semester": 1, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "UI/UX디자인", "year": 1, "semester": 1, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "웹프로그래밍기초", "year": 1, "semester": 1, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "파이썬프로그래밍", "year": 1, "semester": 1, "category": "인공지능 구현", "required": true, "micro_track": "인공지능"},
+    {"name": "인공지능개론", "year": 1, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": "인공지능"},
+
+    {"name": "데이터베이스", "year": 1, "semester": 2, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "자바프로그래밍", "year": 1, "semester": 2, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "웹서버프로그래밍", "year": 1, "semester": 2, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "데이터분석입문", "year": 1, "semester": 2, "category": "빅데이터분석", "required": false, "micro_track": "빅데이터"},
+    {"name": "오픈소스소프트웨어", "year": 1, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": "인공지능"},
+    {"name": "인공신경망", "year": 1, "semester": 2, "category": "인공지능 구현", "required": true, "micro_track": "인공지능"},
+
+    {"name": "객체지향프로그래밍", "year": 2, "semester": 1, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "모바일프로그래밍", "year": 2, "semester": 1, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "웹프로젝트", "year": 2, "semester": 1, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "빅데이터분석프로그래밍", "year": 2, "semester": 1, "category": "빅데이터분석", "required": false, "micro_track": "빅데이터"},
+    {"name": "기계학습", "year": 2, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": "기계학습/딥러닝"},
+    {"name": "딥러닝프로그래밍", "year": 2, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": "기계학습/딥러닝"},
+
+    {"name": "자료구조", "year": 2, "semester": 2, "category": "컴퓨터사고프로그래밍", "required": false, "micro_track": null},
+    {"name": "모바일프로젝트", "year": 2, "semester": 2, "category": "웹/앱 개발 서비스 구현", "required": false, "micro_track": null},
+    {"name": "빅데이터응용프로그래밍", "year": 2, "semester": 2, "category": "빅데이터분석", "required": false, "micro_track": "빅데이터"},
+    {"name": "컴퓨터비전", "year": 2, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": "기계학습/딥러닝"},
+    {"name": "딥러닝응용프로그래밍", "year": 2, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": "기계학습/딥러닝"},
+    {"name": "기계학습프로그래밍", "year": 2, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": null},
+
+    {"name": "빅데이터분석프로젝트", "year": 3, "semester": 1, "category": "빅데이터분석", "required": false, "micro_track": "빅데이터"},
+    {"name": "인공지능서비스프로젝트", "year": 3, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "자연어처리", "year": 3, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "인공지능라이브러리", "year": 3, "semester": 1, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "인공지능캡스톤디자인", "year": 3, "semester": 1, "category": "인공지능 구현", "required": true, "micro_track": null},
+
+    {"name": "현장실습", "year": 3, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "최신인공지능", "year": 3, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "인공지능비즈니스모델", "year": 3, "semester": 2, "category": "인공지능 구현", "required": false, "micro_track": null},
+    {"name": "졸업작품", "year": 3, "semester": 2, "category": "인공지능 구현", "required": true, "micro_track": null}
+  ]
+}
